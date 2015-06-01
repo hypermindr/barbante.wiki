@@ -1,5 +1,3 @@
-## Recommender algorithms
-
 There are currently four recommender algorithms (or "specialists"), and three merge strategies (or "hybrid algorithms") available.
 
 Specialists:
