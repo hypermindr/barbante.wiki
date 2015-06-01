@@ -1,5 +1,3 @@
-## REST interface
-
 The list below shows the main endpoints which are currently available, and their GET/POST parameters: 
 
   - POST
