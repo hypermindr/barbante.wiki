@@ -1,5 +1,3 @@
-## Customization
-
 The customization of Barbante to meet the specific needs of a certain client is done via two configuration files:
   
   - barbante/config/mongoid.yml
