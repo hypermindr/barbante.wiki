@@ -8,7 +8,7 @@ The current implementation of Barbante uses mongodb to handle storage and access
 
 ## Table of Contents
 
-- [[Customization|customization]]
-- [[REST Interface|rest-interface]]
-- [[Setup|setup]]
-- [[Recommender Algorithms|recommender-algorithms]]
+- [[Customization|Customization]]
+- [[REST Interface|REST-Interface]]
+- [[Setup|Setup]]
+- [[Recommender Algorithms|Recommender-Algorithms]]
